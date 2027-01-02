@@ -1,0 +1,1 @@
+{"tool_name":"debian/odil","contents":["debian"],"identifiers":["debian:odil"],"fetched_metadata":{"debian":{"package":"odil","distribution":"debian","release":"sid","component":"main","version":"0.13.0","source":"odil","homepage":"https://github.com/ferdymercury/odil","license":"unknown","blend":"debian-med","popcon":[{"insts":100,"olde":90,"recent":3,"vote":7}]}}}
